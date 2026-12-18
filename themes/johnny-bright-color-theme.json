@@ -183,12 +183,20 @@
     },
     {
       "scope": [
-        "storage.type.js",
-        "storage.type.function.js",
-        "storage.type.class.js",
-        "storage.type.ts",
+        "storage.type.class.ts",
         "storage.type.function.ts",
-        "storage.type.class.ts"
+        "storage.type.interface.ts",
+        "storage.type.ts",
+        "storage.type.type.ts",
+        "support.type.builtin.ts",
+        "support.type.primitive.ts",
+        "storage.type.class.tsx",
+        "storage.type.function.tsx",
+        "storage.type.interface.tsx",
+        "storage.type.tsx",
+        "storage.type.type.tsx",
+        "support.type.builtin.tsx",
+        "support.type.primitive.tsx"
       ],
       "settings": {
         "foreground": "#a99f84"
